@@ -3,6 +3,38 @@
  "updated": "2026-12-28",
  "packs": [
   {
+   "id": "mukhtasar",
+   "name": "المختصر في تفسير القرآن الكريم",
+   "short": "المختصر",
+   "author": "جماعة من علماء التفسير، بإشراف مركز تفسير للدراسات القرآنية",
+   "kind": "مختصر",
+   "subject": "تفسير",
+   "language": "ar",
+   "version": 1,
+   "coverage": 6236,
+   "review": "reviewed",
+   "size": 2096793,
+   "download": 646333,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/mukhtasar-v1/mukhtasar-1.zip",
+   "sha256": "83f21c6b29eb65538c2c21889ffc1544943dbe3d3bfe1ac739b13ac73c553981"
+  },
+  {
+   "id": "muyassar",
+   "name": "التفسير الميسّر",
+   "short": "الميسّر",
+   "author": "نخبة من العلماء، مجمع الملك فهد لطباعة المصحف الشريف",
+   "kind": "مختصر",
+   "subject": "تفسير",
+   "language": "ar",
+   "version": 1,
+   "coverage": 6236,
+   "review": "reviewed",
+   "size": 2046675,
+   "download": 654046,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/muyassar-v1/muyassar-1.zip",
+   "sha256": "62eff9f3044df45d5b880eb453be4d4ee5af5346fe993d1290ffb61d24ccec8e"
+  },
+  {
    "id": "wajiz-wahidi",
    "name": "الوجيز في تفسير الكتاب العزيز",
    "short": "الوجيز",
@@ -33,6 +65,22 @@
    "download": 1867598,
    "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/baydawi-v1/baydawi-1.zip",
    "sha256": "46b7eb102c7058b9500d4e16e0105f0d08eda693f935750abef7a0fb7f5eb259"
+  },
+  {
+   "id": "saadi",
+   "name": "تيسير الكريم الرحمن في تفسير كلام المنان",
+   "short": "السعدي",
+   "author": "عبد الرحمن بن ناصر السعدي (ت ١٣٧٦هـ)",
+   "kind": "متوسط",
+   "subject": "تفسير",
+   "language": "ar",
+   "version": 1,
+   "coverage": 6236,
+   "review": "reviewed",
+   "size": 5588724,
+   "download": 1738671,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/saadi-v1/saadi-1.zip",
+   "sha256": "382dafa3a0ce23199c71800943b5f65d397e413633298c6dd2b1f68a0d4a6139"
   },
   {
    "id": "fath-al-qadir",
