@@ -67,6 +67,22 @@
    "sha256": "46b7eb102c7058b9500d4e16e0105f0d08eda693f935750abef7a0fb7f5eb259"
   },
   {
+   "id": "makki",
+   "name": "الهداية إلى بلوغ النهاية",
+   "short": "مكي",
+   "author": "مكي بن أبي طالب القيسي (ت ٤٣٧هـ)",
+   "kind": "متوسط",
+   "subject": "تفسير",
+   "language": "ar",
+   "version": 1,
+   "coverage": 6226,
+   "review": "reviewed",
+   "size": 9473973,
+   "download": 2633383,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/makki-v1/makki-1.zip",
+   "sha256": "cd7569d50661a17d75e82d7c3e65b92a39febcff95edafd8f332cf5b7fb10d04"
+  },
+  {
    "id": "saadi",
    "name": "تيسير الكريم الرحمن في تفسير كلام المنان",
    "short": "السعدي",
