@@ -58,13 +58,13 @@
    "kind": "مطوّل",
    "subject": "تفسير",
    "language": "ar",
-   "version": 1,
+   "version": 2,
    "coverage": 6235,
    "review": "reviewed",
-   "size": 32605515,
-   "download": 7596560,
-   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/qurtubi-v1/qurtubi-1.zip",
-   "sha256": "6c1542fbfd1c543b763a9ef508c957d29adb312a563eed84ecb11d931fcda4fb"
+   "size": 32596828,
+   "download": 7596173,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/qurtubi-v2/qurtubi-2.zip",
+   "sha256": "7af484a8a3b0875f5cd518091a8d7799412f14ce1e19e14ff938b1105249f915"
   }
  ]
 }
