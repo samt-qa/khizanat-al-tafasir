@@ -1,0 +1,70 @@
+{
+ "format": 1,
+ "updated": "2026-12-28",
+ "packs": [
+  {
+   "id": "wajiz-wahidi",
+   "name": "الوجيز في تفسير الكتاب العزيز",
+   "short": "الوجيز",
+   "author": "أبو الحسن الواحدي (ت ٤٦٨هـ)",
+   "kind": "مختصر",
+   "subject": "تفسير",
+   "language": "ar",
+   "version": 1,
+   "coverage": 5253,
+   "review": "reviewed",
+   "size": 2042891,
+   "download": 656412,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/wajiz-wahidi-v1/wajiz-wahidi-1.zip",
+   "sha256": "39fa55deeb72be25df5ca6807b809579b64a0cac9688cfa494d2827d4107e692"
+  },
+  {
+   "id": "baydawi",
+   "name": "أنوار التنزيل وأسرار التأويل",
+   "short": "البيضاوي",
+   "author": "ناصر الدين البيضاوي (ت ٦٨٥هـ)",
+   "kind": "متوسط",
+   "subject": "تفسير",
+   "language": "ar",
+   "version": 1,
+   "coverage": 6236,
+   "review": "reviewed",
+   "size": 7069371,
+   "download": 1867598,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/baydawi-v1/baydawi-1.zip",
+   "sha256": "46b7eb102c7058b9500d4e16e0105f0d08eda693f935750abef7a0fb7f5eb259"
+  },
+  {
+   "id": "fath-al-qadir",
+   "name": "فتح القدير الجامع بين فنَّي الرواية والدراية من علم التفسير",
+   "short": "فتح القدير",
+   "author": "محمد بن علي الشوكاني (ت ١٢٥٠هـ)",
+   "kind": "مطوّل",
+   "subject": "تفسير",
+   "language": "ar",
+   "version": 1,
+   "coverage": 6236,
+   "review": "reviewed",
+   "size": 19990334,
+   "download": 4392888,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/fath-al-qadir-v1/fath-al-qadir-1.zip",
+   "sha256": "37534f39b98c9cd0eacc3de01c27365c0cc6ca1d4bf15eb09cdfaf9749cb9a1f"
+  },
+  {
+   "id": "qurtubi",
+   "name": "الجامع لأحكام القرآن",
+   "short": "القرطبي",
+   "author": "محمد بن أحمد القرطبي (ت ٦٧١هـ)",
+   "kind": "مطوّل",
+   "subject": "تفسير",
+   "language": "ar",
+   "version": 1,
+   "coverage": 6235,
+   "review": "reviewed",
+   "size": 32605515,
+   "download": 7596560,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/qurtubi-v1/qurtubi-1.zip",
+   "sha256": "6c1542fbfd1c543b763a9ef508c957d29adb312a563eed84ecb11d931fcda4fb"
+  }
+ ]
+}
