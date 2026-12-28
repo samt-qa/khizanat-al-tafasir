@@ -10,13 +10,13 @@
    "kind": "مختصر",
    "subject": "تفسير",
    "language": "ar",
-   "version": 1,
+   "version": 2,
    "coverage": 6236,
    "review": "reviewed",
-   "size": 2096793,
-   "download": 646333,
-   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/mukhtasar-v1/mukhtasar-1.zip",
-   "sha256": "83f21c6b29eb65538c2c21889ffc1544943dbe3d3bfe1ac739b13ac73c553981"
+   "size": 2108769,
+   "download": 651056,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/mukhtasar-v2/mukhtasar-2.zip",
+   "sha256": "9d9c6599cc2092f8dda45462046721c420a54b89edb17eda73fc1b317b6207ae"
   },
   {
    "id": "muyassar",
