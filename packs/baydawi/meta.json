@@ -9,7 +9,7 @@
  "kind": "متوسط",
  "subject": "تفسير",
  "about": "تفسير محرَّر موجز العبارة، يعتني باللغة والبلاغة والأصول.",
- "version": 1,
+ "version": 2,
  "coverage": 6236,
  "source": {
   "name": "spa5k/tafsir_api",

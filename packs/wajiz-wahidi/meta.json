@@ -9,7 +9,7 @@
  "kind": "مختصر",
  "subject": "تفسير",
  "about": "تفسير وجيز يقتصر على قول واحد في معنى الآية.",
- "version": 2,
+ "version": 3,
  "coverage": 5253,
  "source": {
   "name": "spa5k/tafsir_api",

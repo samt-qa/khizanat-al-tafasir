@@ -9,7 +9,7 @@
  "kind": "مختصر",
  "subject": "تفسير",
  "about": "تفسير موجز يبيّن معنى كل آية بعبارة قصيرة واضحة.",
- "version": 2,
+ "version": 3,
  "coverage": 6236,
  "source": {
   "name": "spa5k/tafsir_api",

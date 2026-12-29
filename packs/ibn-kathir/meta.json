@@ -9,7 +9,7 @@
  "kind": "مطوّل",
  "subject": "تفسير",
  "about": "تفسير القرآن بالقرآن ثم بالسنة وأقوال السلف، مع نقد الأسانيد.",
- "version": 1,
+ "version": 2,
  "coverage": 6236,
  "source": {
   "name": "spa5k/tafsir_api",

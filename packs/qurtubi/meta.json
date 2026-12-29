@@ -9,7 +9,7 @@
  "kind": "مطوّل",
  "subject": "تفسير",
  "about": "تفسير جامع يتوسّع في أحكام الفقه المستنبطة من الآيات.",
- "version": 3,
+ "version": 4,
  "coverage": 6235,
  "source": {
   "name": "spa5k/tafsir_api",

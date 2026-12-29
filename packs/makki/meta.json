@@ -9,7 +9,7 @@
  "kind": "متوسط",
  "subject": "تفسير",
  "about": "تفسير جامع للمعاني والأحكام وعلوم القرآن.",
- "version": 2,
+ "version": 3,
  "coverage": 6226,
  "source": {
   "name": "spa5k/tafsir_api",

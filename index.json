@@ -10,13 +10,13 @@
    "kind": "مختصر",
    "subject": "تفسير",
    "language": "ar",
-   "version": 2,
+   "version": 3,
    "coverage": 6236,
    "review": "reviewed",
-   "size": 2108769,
-   "download": 651056,
-   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/mukhtasar-v2/mukhtasar-2.zip",
-   "sha256": "9d9c6599cc2092f8dda45462046721c420a54b89edb17eda73fc1b317b6207ae"
+   "size": 2108914,
+   "download": 651112,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/mukhtasar-v3/mukhtasar-3.zip",
+   "sha256": "547ddfd4696d575f1c6e92732c9e477d8c61e94c2b205a90fc21d1e70e28ea18"
   },
   {
    "id": "muyassar",
@@ -42,13 +42,13 @@
    "kind": "مختصر",
    "subject": "تفسير",
    "language": "ar",
-   "version": 2,
+   "version": 3,
    "coverage": 5253,
    "review": "reviewed",
    "size": 2042887,
-   "download": 656406,
-   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/wajiz-wahidi-v2/wajiz-wahidi-2.zip",
-   "sha256": "70b983b07df8e4692ee68c36ba426ea68c9471bbab1d957a9a2d2e494d59090d"
+   "download": 656404,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/wajiz-wahidi-v3/wajiz-wahidi-3.zip",
+   "sha256": "13697e12fe704060f681e26efc9944236c756a87d4b8147af436553d960a3d40"
   },
   {
    "id": "baydawi",
@@ -58,13 +58,13 @@
    "kind": "متوسط",
    "subject": "تفسير",
    "language": "ar",
-   "version": 1,
+   "version": 2,
    "coverage": 6236,
    "review": "reviewed",
-   "size": 7069371,
-   "download": 1867598,
-   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/baydawi-v1/baydawi-1.zip",
-   "sha256": "46b7eb102c7058b9500d4e16e0105f0d08eda693f935750abef7a0fb7f5eb259"
+   "size": 7069327,
+   "download": 1867625,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/baydawi-v2/baydawi-2.zip",
+   "sha256": "bf50e42adabb5272690dd4a19a5e2c6b56de08f0127fb5dca7fae60f11ee9342"
   },
   {
    "id": "makki",
@@ -74,13 +74,13 @@
    "kind": "متوسط",
    "subject": "تفسير",
    "language": "ar",
-   "version": 2,
+   "version": 3,
    "coverage": 6226,
    "review": "reviewed",
-   "size": 9473950,
-   "download": 2633367,
-   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/makki-v2/makki-2.zip",
-   "sha256": "c779e3dff55de7bd1622375e03242791b7386ea6e1d4512ca708a67a2f4286ce"
+   "size": 9473948,
+   "download": 2633358,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/makki-v3/makki-3.zip",
+   "sha256": "7617b0ebca76e4862881f814a81fbb06575c830e416c3201af83bfb7d97a717f"
   },
   {
    "id": "saadi",
@@ -106,13 +106,13 @@
    "kind": "مطوّل",
    "subject": "تفسير",
    "language": "ar",
-   "version": 2,
+   "version": 3,
    "coverage": 6236,
    "review": "reviewed",
-   "size": 19990324,
-   "download": 4392890,
-   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/fath-al-qadir-v2/fath-al-qadir-2.zip",
-   "sha256": "3512e85a5323f9bff304e32ea4790921ae89d551bfcd087c63cdb8f52623f0d8"
+   "size": 19990319,
+   "download": 4392964,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/fath-al-qadir-v3/fath-al-qadir-3.zip",
+   "sha256": "05547dbb05f5564f34453567ca10bb4a009afe4bde286ad413dda06b94ac2240"
   },
   {
    "id": "ibn-kathir",
@@ -122,13 +122,13 @@
    "kind": "مطوّل",
    "subject": "تفسير",
    "language": "ar",
-   "version": 1,
+   "version": 2,
    "coverage": 6236,
    "review": "reviewed",
-   "size": 25279821,
-   "download": 5549946,
-   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/ibn-kathir-v1/ibn-kathir-1.zip",
-   "sha256": "8c187e1ff5b48f3c3f48de6a3a566c5d478472b92c00df51b50e906f37a23038"
+   "size": 25280139,
+   "download": 5550219,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/ibn-kathir-v2/ibn-kathir-2.zip",
+   "sha256": "7cf437a203a0e46ceea74187a7135505ba6f1987d155bbfbc3a7c03e9451a78c"
   },
   {
    "id": "qurtubi",
@@ -138,13 +138,13 @@
    "kind": "مطوّل",
    "subject": "تفسير",
    "language": "ar",
-   "version": 3,
+   "version": 4,
    "coverage": 6235,
    "review": "reviewed",
-   "size": 32596141,
-   "download": 7596131,
-   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/qurtubi-v3/qurtubi-3.zip",
-   "sha256": "b17cb031745d4e4920f5ea94022540071eaf2424bcf42e367df798f0efa99318"
+   "size": 32598740,
+   "download": 7597635,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/qurtubi-v4/qurtubi-4.zip",
+   "sha256": "6e0319d6334ff4aa029b18c125a3b18cc40716594baee31ef8f5d9a27478cff1"
   }
  ]
 }
