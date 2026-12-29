@@ -9,7 +9,7 @@
  "kind": "مطوّل",
  "subject": "تفسير",
  "about": "يجمع التفسير بالدراية (اللغة والمعنى) ثم بالرواية (المأثور) في كل مقطع.",
- "version": 1,
+ "version": 2,
  "coverage": 6236,
  "source": {
   "name": "spa5k/tafsir_api",
