@@ -51,6 +51,22 @@
    "sha256": "13697e12fe704060f681e26efc9944236c756a87d4b8147af436553d960a3d40"
   },
   {
+   "id": "baghawi",
+   "name": "معالم التنزيل في تفسير القرآن",
+   "short": "البغوي",
+   "author": "الحسين بن مسعود البغوي (ت ٥١٦هـ)",
+   "kind": "متوسط",
+   "subject": "تفسير",
+   "language": "ar",
+   "version": 1,
+   "coverage": 6236,
+   "review": "reviewed",
+   "size": 14547480,
+   "download": 3381449,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/baghawi-v1/baghawi-1.zip",
+   "sha256": "f81766e21a05cd255042608f39e753facc00518508e37bcfda5173a89c1438e0"
+  },
+  {
    "id": "baydawi",
    "name": "أنوار التنزيل وأسرار التأويل",
    "short": "البيضاوي",
@@ -145,6 +161,22 @@
    "download": 7597635,
    "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/qurtubi-v4/qurtubi-4.zip",
    "sha256": "6e0319d6334ff4aa029b18c125a3b18cc40716594baee31ef8f5d9a27478cff1"
+  },
+  {
+   "id": "tabari",
+   "name": "جامع البيان عن تأويل آي القرآن",
+   "short": "الطبري",
+   "author": "محمد بن جرير الطبري (ت ٣١٠هـ)",
+   "kind": "مطوّل",
+   "subject": "تفسير",
+   "language": "ar",
+   "version": 1,
+   "coverage": 6236,
+   "review": "reviewed",
+   "size": 37460975,
+   "download": 8459863,
+   "url": "https://github.com/samt-qa/khizanat-al-tafasir/releases/download/tabari-v1/tabari-1.zip",
+   "sha256": "a83a3229828e080e5b4667b906bf955dd10e72be07e28b20ddc5e4a839733c23"
   }
  ]
 }
